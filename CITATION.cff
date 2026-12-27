@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use BW-SDST-FSP-PRISM or its 480 verified certificates, please cite this preprint."
+title: "BW-SDST-FSP-PRISM: Exact O(nm) Setup-Aware Taillard Acceleration, Coupled Hungarian Lower Bounds, and Critical-Setup-Guided Iterated Greedy Across All 480 Official Ruiz & Stutzle SDST-FSP Benchmarks"
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: BespokeWorks AI Ltd
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+date-released: 2026-12-27
+license: MIT
+repository-code: https://github.com/c1theo/BW-SDST-FSP-PRISM
+url: https://bespokeworks.ai

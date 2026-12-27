@@ -1,0 +1,203 @@
+{
+  "benchmark": "Official Ruiz & Stutzle (2008, EJOR) / Ruiz-Maroto-Alcaraz (2005) 480-Instance Sequence-Dependent Setup Time Permutation Flowshop (SDST-FSP) Corpus (ssd10, ssd50, ssd100, ssd125 x TA001..TA120)",
+  "total_instances": 480,
+  "taillard_cross_regime_exact_parity": 480,
+  "ablation_1920_1t": {
+    "total_runs": 1920,
+    "wall_sec": 47.92,
+    "arm_summary": {
+      "NEH_Plain": {
+        "mean_reduction_vs_neh_pct": 0.0,
+        "median_reduction_vs_neh_pct": 0.0,
+        "mean_gap_to_blind_lb_pct": 51.1663,
+        "total_makespan_sum": 4981764
+      },
+      "NEH_SDST_1LS": {
+        "mean_reduction_vs_neh_pct": 0.996,
+        "median_reduction_vs_neh_pct": 0.8608,
+        "mean_gap_to_blind_lb_pct": 49.6587,
+        "total_makespan_sum": 4946483
+      },
+      "IG_NoAccel_Abl": {
+        "mean_reduction_vs_neh_pct": 2.7361,
+        "median_reduction_vs_neh_pct": 2.0885,
+        "mean_gap_to_blind_lb_pct": 47.0134,
+        "total_makespan_sum": 4922460
+      },
+      "BW_SDST_FSP_PRISM": {
+        "mean_reduction_vs_neh_pct": 4.4379,
+        "median_reduction_vs_neh_pct": 4.1145,
+        "mean_gap_to_blind_lb_pct": 44.2878,
+        "total_makespan_sum": 4839321
+      }
+    },
+    "paired_wilcoxon_vs_prism": {
+      "NEH_Plain": {
+        "wins": 478,
+        "ties": 0,
+        "losses": 2,
+        "mean_improvement_pct": 4.4379,
+        "wilcoxon_stat": 115433.0,
+        "p_value_one_sided": 1.2182538905025693e-80
+      },
+      "NEH_SDST_1LS": {
+        "wins": 478,
+        "ties": 1,
+        "losses": 1,
+        "mean_improvement_pct": 3.4783,
+        "wilcoxon_stat": 114911.5,
+        "p_value_one_sided": 2.301442192946757e-80
+      },
+      "IG_NoAccel_Abl": {
+        "wins": 438,
+        "ties": 18,
+        "losses": 24,
+        "mean_improvement_pct": 1.7452,
+        "wilcoxon_stat": 105885.0,
+        "p_value_one_sided": 9.843303911253286e-75
+      }
+    }
+  },
+  "push_480_8t": {
+    "verified_certificates": 480,
+    "total_ops_verified": 878000,
+    "total_setups_verified": 871800,
+    "total_evals": 9753941715,
+    "total_iters": 2473627,
+    "total_drift": 0,
+    "wall_sec": 264.34,
+    "mean_reduction_vs_neh_pct": 5.1226,
+    "median_reduction_vs_neh_pct": 4.9237,
+    "mean_reduction_vs_ig1t_pct": 2.445,
+    "wins_vs_ig1t": 464,
+    "ties_vs_ig1t": 15,
+    "losses_vs_ig1t": 1,
+    "wilcoxon_8t_vs_ig1t_p_one_sided": 3.5472651519946954e-78,
+    "mean_gap_to_blind_lb_pct": 43.1776,
+    "combined_480_certs_sha256": "44f3a2aac51d745495e07951c63d7b868c65224eaeac8e0236365fc69452ab18",
+    "by_regime": {
+      "ssd10": {
+        "count": 120,
+        "ig1t_mean_red_vs_neh_pct": 2.0199,
+        "prism1t_mean_red_vs_neh_pct": 2.7501,
+        "prism8t_mean_red_vs_neh_pct": 3.1233,
+        "prism8t_mean_red_vs_ig1t_pct": 1.1205,
+        "prism8t_mean_gap_lb_pct": 9.5129,
+        "prism8t_total_makespan": 862286
+      },
+      "ssd50": {
+        "count": 120,
+        "ig1t_mean_red_vs_neh_pct": 2.5586,
+        "prism1t_mean_red_vs_neh_pct": 4.1093,
+        "prism8t_mean_red_vs_neh_pct": 4.7199,
+        "prism8t_mean_red_vs_ig1t_pct": 2.2038,
+        "prism8t_mean_gap_lb_pct": 31.8103,
+        "prism8t_total_makespan": 1081339
+      },
+      "ssd100": {
+        "count": 120,
+        "ig1t_mean_red_vs_neh_pct": 3.1883,
+        "prism1t_mean_red_vs_neh_pct": 5.353,
+        "prism8t_mean_red_vs_neh_pct": 6.0874,
+        "prism8t_mean_red_vs_ig1t_pct": 2.9792,
+        "prism8t_mean_gap_lb_pct": 59.0482,
+        "prism8t_total_makespan": 1357832
+      },
+      "ssd125": {
+        "count": 120,
+        "ig1t_mean_red_vs_neh_pct": 3.1777,
+        "prism1t_mean_red_vs_neh_pct": 5.5393,
+        "prism8t_mean_red_vs_neh_pct": 6.5598,
+        "prism8t_mean_red_vs_ig1t_pct": 3.4766,
+        "prism8t_mean_gap_lb_pct": 72.3388,
+        "prism8t_total_makespan": 1495712
+      }
+    },
+    "by_size": {
+      "20x5": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 7.4964,
+        "mean_red_vs_ig1t_pct": 1.0414,
+        "mean_gap_lb_pct": 27.8439,
+        "mean_time_sec": 0.201
+      },
+      "20x10": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 6.0976,
+        "mean_red_vs_ig1t_pct": 0.8491,
+        "mean_gap_lb_pct": 39.532,
+        "mean_time_sec": 0.201
+      },
+      "20x20": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 4.4957,
+        "mean_red_vs_ig1t_pct": 0.5117,
+        "mean_gap_lb_pct": 47.8046,
+        "mean_time_sec": 0.201
+      },
+      "50x5": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 7.554,
+        "mean_red_vs_ig1t_pct": 2.9649,
+        "mean_gap_lb_pct": 28.2902,
+        "mean_time_sec": 0.201
+      },
+      "50x10": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 6.3372,
+        "mean_red_vs_ig1t_pct": 2.6858,
+        "mean_gap_lb_pct": 41.7993,
+        "mean_time_sec": 0.201
+      },
+      "50x20": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 5.1125,
+        "mean_red_vs_ig1t_pct": 2.7741,
+        "mean_gap_lb_pct": 51.8685,
+        "mean_time_sec": 0.201
+      },
+      "100x5": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 6.6537,
+        "mean_red_vs_ig1t_pct": 4.175,
+        "mean_gap_lb_pct": 30.8089,
+        "mean_time_sec": 0.351
+      },
+      "100x10": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 5.4075,
+        "mean_red_vs_ig1t_pct": 3.8198,
+        "mean_gap_lb_pct": 41.3972,
+        "mean_time_sec": 0.351
+      },
+      "100x20": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 4.0717,
+        "mean_red_vs_ig1t_pct": 3.0587,
+        "mean_gap_lb_pct": 53.0335,
+        "mean_time_sec": 0.351
+      },
+      "200x10": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 4.2914,
+        "mean_red_vs_ig1t_pct": 3.7994,
+        "mean_gap_lb_pct": 43.5007,
+        "mean_time_sec": 0.601
+      },
+      "200x20": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 2.7385,
+        "mean_red_vs_ig1t_pct": 2.4814,
+        "mean_gap_lb_pct": 55.7921,
+        "mean_time_sec": 0.602
+      },
+      "500x20": {
+        "count": 40,
+        "mean_red_vs_neh_pct": 1.2148,
+        "mean_red_vs_ig1t_pct": 1.1792,
+        "mean_gap_lb_pct": 56.4598,
+        "mean_time_sec": 1.005
+      }
+    }
+  }
+}
